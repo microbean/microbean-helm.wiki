@@ -9,7 +9,7 @@ Here is the list of relevant [`helm/helm`](https://github.com/helm/helm) commits
 - [x] ~https://github.com/helm/helm/commit/b065ffe (no change needed)~
 - [x] ~https://github.com/helm/helm/commit/98e5006 (already implemented)~
 - [x] ~https://github.com/helm/helm/commit/9bac0a4 (already implemented)~
-- [ ] https://github.com/helm/helm/commit/5b77335
+- [ ] ~https://github.com/helm/helm/commit/5b77335 (not applicable; `microbean-helm` only writes `.tar` files at the moment)~
 - [ ] https://github.com/helm/helm/commit/a78336a (probably not)
 - [ ] https://github.com/helm/helm/commit/2f252e9
 - [ ] https://github.com/helm/helm/commit/a66a39a (did I do this already?)
