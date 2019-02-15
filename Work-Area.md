@@ -15,7 +15,7 @@ Here is the list of relevant [`helm/helm`](https://github.com/helm/helm) commits
 - [x] https://github.com/helm/helm/commit/a66a39a (I effectively implemented this via gRPC health checks)
 - [x] ~https://github.com/helm/helm/commit/13730b0 (no change needed)~
 - [x] ~https://github.com/helm/helm/commit/3014b92 (not applicable)~
-- [ ] https://github.com/helm/helm/commit/3625241 (maybe)
+- [x] ~https://github.com/helm/helm/commit/3625241 (not applicable)~
 - [ ] https://github.com/helm/helm/commit/141e015 (?)
 - [ ] https://github.com/helm/helm/commit/2dd9b34 (may not be anything to do)
 
