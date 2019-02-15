@@ -7,7 +7,7 @@ Here is the list of relevant [`helm/helm`](https://github.com/helm/helm) commits
 - [x] ~https://github.com/helm/helm/commit/4947e5a (no change needed)~
 - [x] ~https://github.com/helm/helm/commit/2cee4c6 (no change needed)~
 - [x] ~https://github.com/helm/helm/commit/b065ffe (no change needed)~
-- [ ] https://github.com/helm/helm/commit/98e5006
+- [x] ~https://github.com/helm/helm/commit/98e5006 (already implemented)~
 - [ ] https://github.com/helm/helm/commit/9bac0a4
 - [ ] https://github.com/helm/helm/commit/5b77335
 - [ ] https://github.com/helm/helm/commit/a78336a (probably not)
