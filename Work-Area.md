@@ -4,7 +4,7 @@ Here is the list of relevant [`helm/helm`](https://github.com/helm/helm) commits
 
 ## 2.9.0 Commits
 
-- [x] https://github.com/helm/helm/commit/4947e5a (no change needed)
+- [x] ~https://github.com/helm/helm/commit/4947e5a (no change needed)~
 - [ ] https://github.com/helm/helm/commit/2cee4c6
 - [ ] https://github.com/helm/helm/commit/b065ffe
 - [ ] https://github.com/helm/helm/commit/98e5006
