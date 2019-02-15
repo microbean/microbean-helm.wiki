@@ -12,7 +12,7 @@ Here is the list of relevant [`helm/helm`](https://github.com/helm/helm) commits
 - [x] ~https://github.com/helm/helm/commit/5b77335 (not applicable; `microbean-helm` only writes `.tar` files at the moment)~
 - [x] ~https://github.com/helm/helm/commit/a78336a (no change needed)~
 - [x] https://github.com/helm/helm/commit/2f252e9 (implemented)
-- [ ] https://github.com/helm/helm/commit/a66a39a (did I do this already?)
+- [x] https://github.com/helm/helm/commit/a66a39a (I effectively implemented this via gRPC health checks)
 - [ ] https://github.com/helm/helm/commit/13730b0 (probably not)
 - [ ] https://github.com/helm/helm/commit/3014b92
 - [ ] https://github.com/helm/helm/commit/3625241 (maybe)
